@@ -1,0 +1,203 @@
+body{
+
+    background-image: url(imagenes/fondo.jpg);
+    background-color: red;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+ }
+
+
+ .hoja-blanca{
+
+    background-color: transparent;
+    margin: auto;
+    border: none;
+    width: 95%;
+    max-width: 1000px;
+    padding: 10px;
+    border: 1px solid lightgray;
+ }
+
+ .encabezado-flex{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid black;
+    margin-bottom: 20px;
+ }
+
+ .titulo-azul{
+
+    border-radius: 20px;
+    background-color: white;
+    padding: 10px 20px;
+    display: inline-block;
+    box-shadow: 3px 3px 10px;
+    font-weight: bold;
+    color: grey;
+    font-size: 32px;
+    
+ }
+
+ .contenedor-flex{
+
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    margin: 30px 0;
+ }
+
+ .caja-info{
+
+    flex: 1;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+    border: 2px solid gray;
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.2);
+    background-color: white;
+ }
+
+ .caja-info img{
+
+    width: 80px;
+    margin-top: 10px;
+ }
+
+ .caja-info h3{
+    color: white;
+    margin: -15px -15px 15px -15px;
+    padding: 15px;
+    font-size: 16px;
+    text-align: center;
+ }
+
+ .html-borde{border-color: orangered;}
+ .css-borde{border-color: cadetblue;}
+ .js-borde{border-color: green;}
+
+ .html-borde h3{
+    background-color: orangered;
+ }
+
+ .css-borde h3{
+    background-color: blue;
+ }
+
+ .js-borde h3{
+    background-color: lawngreen;
+ }
+
+ .resaltado{
+    background-color: yellow;
+ }
+
+ .subrayado{
+
+    text-decoration: underline;
+ }
+
+ .img-centrada{
+
+    display: block;
+    margin: 20px auto;
+    width: 100%;
+    max-width: 600px;
+    box-shadow: 8px 8px 8px rgba(0, 0, 0, 0.4);
+ }
+
+ .cuadro-resumen{
+
+    margin-top: 40px;
+    padding: 20px;
+    border: 1px solid whitesmoke;
+    background-color: white;
+    font-style: italic;
+    text-align: center;
+    box-shadow: inset 0px 0px 10px rgba(0, 0, 0, 0.5) ;
+ }
+
+ .logo-isil{
+
+    border-radius: 50%;
+    position: relative;
+    top: -15px;
+ }
+
+ .subtitulo-definiciones{
+    font-weight: bold;
+    text-decoration: underline;
+ }
+
+ .recuadro-negro{
+   border: 2px solid black;
+   padding: 15px;
+   background-color: rgba(255, 255, 255, 0.3);
+ }
+
+ .caja-analogia{
+   flex: 1;
+   border: 1px solid gray;
+   text-align: left;
+   margin: 10px;
+   padding: 15px;
+   font-size: 14px;
+   line-height: 1.6;
+   min-width: 0px;
+   min-height: 450px;
+   display: flex;
+   flex-direction: column;
+   background-color: white;
+   box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.2);
+ }
+
+ .caja-analogia strong{
+   display: block;
+   padding: 10px;
+   margin-top: 10px;
+ }
+
+ .caja-analogia p{
+   padding: 0;
+   margin-top: 10px;
+ }
+
+ .header-analogia{
+   color: white;
+   text-align: center;
+   padding: 15px;
+   margin: -15px -15px 15px -15px;
+   width: auto;
+   box-sizing: border-box;
+   font-weight: bold;
+   text-transform: uppercase;
+   display: block;
+ }
+
+.html-header{background-color: orangered;}
+.css-header{background-color: cadetblue;}
+.js-header{background-color: green;}
+
+.imagen-sombra{
+   text-align: center;
+   margin: 40px 0;
+}
+
+.casa-sombra{
+   width: 100%;
+   max-width: 450px;
+   display: block;
+   margin: 0 auto 30px auto;
+   box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+   border-radius: 5px;
+}
+
+.linea-separadora{
+   border: none;
+   border-top: 2px solid black;
+   width: 90%;
+   margin: 20px auto;
+}
